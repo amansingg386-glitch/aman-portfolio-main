@@ -1,0 +1,27 @@
+.character-2d-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.character-2d-image {
+  max-width: 65vh;
+  max-height: 65vh;
+  object-fit: contain;
+  filter: drop-shadow(0 0 20px rgba(0, 195, 255, 0.4));
+  transform: translateY(0);
+}
+
+@media screen and (max-width: 1024px) {
+  .character-2d-image {
+    max-width: 45vh;
+    max-height: 45vh;
+  }
+}
